@@ -34,7 +34,7 @@ I enjoy building practical applications, exploring cybersecurity, and solving re
 |---|---|
 | [Expense Tracker](https://github.com/akshara-git-code/expense-tracker) | Personal expense tracking application |
 | [Weather App](https://github.com/akshara-git-code/weather-app) | Weather forecasting application |
-| [E-commerce Website](https://github.com/akshara-git-code/ecommerce-website) | Full-stack e-commerce application |
+| [E-commerce Website](https://github.com/akshara-git-code/ecommerce-website) | Full-stack e-commerce application · [Live Demo](https://ecommerce-website-luip.onrender.com) |
 
 ---
 
