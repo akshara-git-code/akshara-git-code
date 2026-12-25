@@ -1,4 +1,4 @@
-# Hey, I'm Akshara Erramshetti 👋
+# Hey, I'm Akshara Erramshetti 
 
 ### Cybersecurity Student | Aspiring Software Developer
 
